@@ -227,7 +227,6 @@ Eternal Word Television Network	I370.10183.schedulesdirect.org	US: Eternal Word 
 Family Movie Classic	I314.122068.schedulesdirect.org	US: Family Movie Classic | US: Family Movie Classic HD | USA Family Movie Classic | Family Movie Classic HD
 Fanduel Sports Network Detroit	I663.71232.gracenote.com	US: Fanduel Sports Network Detroit | US: Fanduel Sports Network Detroit HD | USA Fanduel Sports Network Detroit | Fanduel Sports Network Detroit HD
 Fanduel Sports Network Detroit HD	I663.71234.gracenote.com	US: Fanduel Sports Network Detroit HD | USA Fanduel Sports Network Detroit HD | Fanduel Sports Network Detroit
-Fanduel Sports Network Florida	I1720.50728.gracenote.com	US: Fanduel Sports Network Florida | US: Fanduel Sports Network Florida HD | USA Fanduel Sports Network Florida | Fanduel Sports Network Florida HD
 Fanduel Sports Network Florida	I654.71236.gracenote.com	US: Fanduel Sports Network Florida | US: Fanduel Sports Network Florida HD | USA Fanduel Sports Network Florida | Fanduel Sports Network Florida HD
 Fanduel Sports Network Florida HD	I654.71238.gracenote.com	US: Fanduel Sports Network Florida HD | USA Fanduel Sports Network Florida HD | Fanduel Sports Network Florida
 Fanduel Sports Network Mid West	I1748.50057.gracenote.com	US: Fanduel Sports Network Mid West | US: Fanduel Sports Network Mid West HD | USA Fanduel Sports Network Mid West | Fanduel Sports Network Mid West HD
