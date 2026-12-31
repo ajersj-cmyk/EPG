@@ -408,7 +408,16 @@ MLB 6	I726.60882.schedulesdirect.org	US: MLB 6 | US: MLB 6 HD | USA MLB 6 | MLB 
 MLB 7	I727.60883.schedulesdirect.org	US: MLB 7 | US: MLB 7 HD | USA MLB 7 | MLB 7 HD
 MLB 8	I728.60884.schedulesdirect.org	US: MLB 8 | US: MLB 8 HD | USA MLB 8 | MLB 8 HD
 MLB 9	I729.60885.schedulesdirect.org	US: MLB 9 | US: MLB 9 HD | USA MLB 9 | MLB 9 HD
+MLB Extra Innings 1	MLBEI1.89873.gracenote.com	US: MLB Extra Innings 1 | US: MLB Extra Innings 1 HD | USA MLB Extra Innings 1 | MLB Extra Innings 1 HD
+MLB Extra Innings 2	MLBEI2.89807.gracenote.com	US: MLB Extra Innings 2 | US: MLB Extra Innings 2 HD | USA MLB Extra Innings 2 | MLB Extra Innings 2 HD
+MLB Extra Innings 3	MLBEI3.89808.gracenote.com	US: MLB Extra Innings 3 | US: MLB Extra Innings 3 HD | USA MLB Extra Innings 3 | MLB Extra Innings 3 HD
+MLB Extra Innings 4	MLBEI4.89809.gracenote.com	US: MLB Extra Innings 4 | US: MLB Extra Innings 4 HD | USA MLB Extra Innings 4 | MLB Extra Innings 4 HD
+MLB Extra Innings 5	MLBEI5.89810.gracenote.com	US: MLB Extra Innings 5 | US: MLB Extra Innings 5 HD | USA MLB Extra Innings 5 | MLB Extra Innings 5 HD
+MLB Extra Innings 6	MLBEI6.89811.gracenote.com	US: MLB Extra Innings 6 | US: MLB Extra Innings 6 HD | USA MLB Extra Innings 6 | MLB Extra Innings 6 HD
+MLB Extra Innings 7	MLBEI7.89812.gracenote.com	US: MLB Extra Innings 7 | US: MLB Extra Innings 7 HD | USA MLB Extra Innings 7 | MLB Extra Innings 7 HD
 MLB Extra Innings 735	I735.50110.schedulesdirect.org	US: MLB Extra Innings 735 | US: MLB Extra Innings 735 HD | USA MLB Extra Innings 735 | MLB Extra Innings 735 HD
+MLB Extra Innings 8	MLBEI8.89813.gracenote.com	US: MLB Extra Innings 8 | US: MLB Extra Innings 8 HD | USA MLB Extra Innings 8 | MLB Extra Innings 8 HD
+MLB Extra Innings 9	MLBEI9.89814.gracenote.com	US: MLB Extra Innings 9 | US: MLB Extra Innings 9 HD | USA MLB Extra Innings 9 | MLB Extra Innings 9 HD
 MLB Network	I213.62079.schedulesdirect.org	US: MLB Network | US: MLB Network HD | USA MLB Network | MLB Network HD
 MLB Network Alternate	I213.62083.schedulesdirect.org	US: MLB Network Alternate | US: MLB Network Alternate HD | USA MLB Network Alternate | MLB Network Alternate HD | US: MLB NETWORK HD | US: MLB Network | MLB Network HD | MLB NETWORK
 MLB Network HD	I213.62081.schedulesdirect.org	US: MLB Network HD | USA MLB Network HD | MLB Network | US: MLB Network
@@ -485,9 +494,25 @@ Next Level Sports HD	I623.87000.schedulesdirect.org	US: Next Level Sports HD | U
 NFL Network	I212.34710.schedulesdirect.org	US: NFL Network | US: NFL Network HD | USA NFL Network | NFL Network HD
 NFL Network HD	I212.45399.schedulesdirect.org	US: NFL Network HD | USA NFL Network HD | NFL Network | US: NFL Network
 NFL Redzone	I211.65025.schedulesdirect.org	US: NFL Redzone | US: NFL Redzone HD | USA NFL Redzone
+NFL Sunday Ticket 1	NFLST1.89368.gracenote.com	US: NFL Sunday Ticket 1 | US: NFL Sunday Ticket 1 HD | USA NFL Sunday Ticket 1 | NFL Sunday Ticket 1 HD
+NFL Sunday Ticket 2	NFLST2.89369.gracenote.com	US: NFL Sunday Ticket 2 | US: NFL Sunday Ticket 2 HD | USA NFL Sunday Ticket 2 | NFL Sunday Ticket 2 HD
+NFL Sunday Ticket 3	NFLST3.89371.gracenote.com	US: NFL Sunday Ticket 3 | US: NFL Sunday Ticket 3 HD | USA NFL Sunday Ticket 3 | NFL Sunday Ticket 3 HD
+NFL Sunday Ticket 4	NFLST4.89372.gracenote.com	US: NFL Sunday Ticket 4 | US: NFL Sunday Ticket 4 HD | USA NFL Sunday Ticket 4 | NFL Sunday Ticket 4 HD
+NFL Sunday Ticket 5	NFLST5.89373.gracenote.com	US: NFL Sunday Ticket 5 | US: NFL Sunday Ticket 5 HD | USA NFL Sunday Ticket 5 | NFL Sunday Ticket 5 HD
+NFL Sunday Ticket 6	NFLST6.89374.gracenote.com	US: NFL Sunday Ticket 6 | US: NFL Sunday Ticket 6 HD | USA NFL Sunday Ticket 6 | NFL Sunday Ticket 6 HD
+NFL Sunday Ticket 7	NFLST7.89375.gracenote.com	US: NFL Sunday Ticket 7 | US: NFL Sunday Ticket 7 HD | USA NFL Sunday Ticket 7 | NFL Sunday Ticket 7 HD
+NFL Sunday Ticket 8	NFLST8.89376.gracenote.com	US: NFL Sunday Ticket 8 | US: NFL Sunday Ticket 8 HD | USA NFL Sunday Ticket 8 | NFL Sunday Ticket 8 HD
+NFL Sunday Ticket 9	NFLST9.89377.gracenote.com	US: NFL Sunday Ticket 9 | US: NFL Sunday Ticket 9 HD | USA NFL Sunday Ticket 9 | NFL Sunday Ticket 9 HD
 NFL SUNDAY TICKET RED ZONE	I211.47216.schedulesdirect.org	US: NFL SUNDAY TICKET RED ZONE | US: NFL SUNDAY TICKET RED ZONE HD | USA NFL SUNDAY TICKET RED ZONE | NFL SUNDAY TICKET RED ZONE HD
 NHK 1 HD	I2049.98286.schedulesdirect.org	US: NHK 1 HD | USA NHK 1 HD | NHK 1
 NHK World-Japan	I322.59155.schedulesdirect.org	US: NHK World-Japan | US: NHK World-Japan HD | USA NHK World-Japan | NHK World-Japan HD
+NHL Center Ice 1	NHLCI1.26197.gracenote.com	US: NHL Center Ice 1 | US: NHL Center Ice 1 HD | USA NHL Center Ice 1 | NHL Center Ice 1 HD
+NHL Center Ice 2	NHLCI2.26198.gracenote.com	US: NHL Center Ice 2 | US: NHL Center Ice 2 HD | USA NHL Center Ice 2 | NHL Center Ice 2 HD
+NHL Center Ice 3	NHLCI3.26199.gracenote.com	US: NHL Center Ice 3 | US: NHL Center Ice 3 HD | USA NHL Center Ice 3 | NHL Center Ice 3 HD
+NHL Center Ice 4	NHLCI4.26200.gracenote.com	US: NHL Center Ice 4 | US: NHL Center Ice 4 HD | USA NHL Center Ice 4 | NHL Center Ice 4 HD
+NHL Center Ice 5	NHLCI5.26201.gracenote.com	US: NHL Center Ice 5 | US: NHL Center Ice 5 HD | USA NHL Center Ice 5 | NHL Center Ice 5 HD
+NHL Center Ice 6	NHLCI6.26202.gracenote.com	US: NHL Center Ice 6 | US: NHL Center Ice 6 HD | USA NHL Center Ice 6 | NHL Center Ice 6 HD
+NHL Center Ice 7	NHLCI7.26203.gracenote.com	US: NHL Center Ice 7 | US: NHL Center Ice 7 HD | USA NHL Center Ice 7 | NHL Center Ice 7 HD
 NHL Center Ice 769	I769.50135.schedulesdirect.org	US: NHL Center Ice 769 | US: NHL Center Ice 769 HD | USA NHL Center Ice 769 | NHL Center Ice 769 HD
 NHL Center Ice 770	I770.50136.schedulesdirect.org	US: NHL Center Ice 770 | US: NHL Center Ice 770 HD | USA NHL Center Ice 770 | NHL Center Ice 770 HD
 NHL Center Ice 771	I771.50137.schedulesdirect.org	US: NHL Center Ice 771 | US: NHL Center Ice 771 HD | USA NHL Center Ice 771 | NHL Center Ice 771 HD
@@ -507,6 +532,17 @@ NHL Center Ice 784	I784.83158.schedulesdirect.org	US: NHL Center Ice 784 | US: N
 NHL Center Ice 785	I785.83171.schedulesdirect.org	US: NHL Center Ice 785 | US: NHL Center Ice 785 HD | USA NHL Center Ice 785 | NHL Center Ice 785 HD
 NHL Center Ice 786	I786.83207.schedulesdirect.org	US: NHL Center Ice 786 | US: NHL Center Ice 786 HD | USA NHL Center Ice 786 | NHL Center Ice 786 HD
 NHL Center Ice 787	I787.83307.schedulesdirect.org	US: NHL Center Ice 787 | US: NHL Center Ice 787 HD | USA NHL Center Ice 787 | NHL Center Ice 787 HD
+NHL Center Ice 8	NHLCI8.26204.gracenote.com	US: NHL Center Ice 8 | US: NHL Center Ice 8 HD | USA NHL Center Ice 8 | NHL Center Ice 8 HD
+NHL Center Ice 9	NHLCI9.29093.gracenote.com	US: NHL Center Ice 9 | US: NHL Center Ice 9 HD | USA NHL Center Ice 9 | NHL Center Ice 9 HD
+NHL Centre Ice (Canada) 1	NHLCA1.89378.gracenote.com	US: NHL Centre Ice (Canada) 1 | US: NHL Centre Ice (Canada) 1 HD | USA NHL Centre Ice (Canada) 1 | NHL Centre Ice (Canada) 1 HD
+NHL Centre Ice (Canada) 2	NHLCA2.89422.gracenote.com	US: NHL Centre Ice (Canada) 2 | US: NHL Centre Ice (Canada) 2 HD | USA NHL Centre Ice (Canada) 2 | NHL Centre Ice (Canada) 2 HD
+NHL Centre Ice (Canada) 3	NHLCA3.89423.gracenote.com	US: NHL Centre Ice (Canada) 3 | US: NHL Centre Ice (Canada) 3 HD | USA NHL Centre Ice (Canada) 3 | NHL Centre Ice (Canada) 3 HD
+NHL Centre Ice (Canada) 4	NHLCA4.89424.gracenote.com	US: NHL Centre Ice (Canada) 4 | US: NHL Centre Ice (Canada) 4 HD | USA NHL Centre Ice (Canada) 4 | NHL Centre Ice (Canada) 4 HD
+NHL Centre Ice (Canada) 5	NHLCA5.89425.gracenote.com	US: NHL Centre Ice (Canada) 5 | US: NHL Centre Ice (Canada) 5 HD | USA NHL Centre Ice (Canada) 5 | NHL Centre Ice (Canada) 5 HD
+NHL Centre Ice (Canada) 6	NHLCA6.89426.gracenote.com	US: NHL Centre Ice (Canada) 6 | US: NHL Centre Ice (Canada) 6 HD | USA NHL Centre Ice (Canada) 6 | NHL Centre Ice (Canada) 6 HD
+NHL Centre Ice (Canada) 7	NHLCA7.89427.gracenote.com	US: NHL Centre Ice (Canada) 7 | US: NHL Centre Ice (Canada) 7 HD | USA NHL Centre Ice (Canada) 7 | NHL Centre Ice (Canada) 7 HD
+NHL Centre Ice (Canada) 8	NHLCA8.89428.gracenote.com	US: NHL Centre Ice (Canada) 8 | US: NHL Centre Ice (Canada) 8 HD | USA NHL Centre Ice (Canada) 8 | NHL Centre Ice (Canada) 8 HD
+NHL Centre Ice (Canada) 9	NHLCA9.89429.gracenote.com	US: NHL Centre Ice (Canada) 9 | US: NHL Centre Ice (Canada) 9 HD | USA NHL Centre Ice (Canada) 9 | NHL Centre Ice (Canada) 9 HD
 NHL Network	I215.58570.schedulesdirect.org	US: NHL Network | US: NHL Network HD | USA NHL Network | NHL Network HD
 NHL Network	I215.58690.schedulesdirect.org	US: NHL Network | US: NHL Network HD | USA NHL Network
 Nick Jr	I301.19211.schedulesdirect.org	US: Nick Jr | US: Nick Jr HD | USA Nick Jr | Nick Jr HD
